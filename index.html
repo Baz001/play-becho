@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Becho, a cozy house for two</title>
+<meta name="description" content="A cozy pixel art house game for two on Windows. Decorate, cook, draw and dance together, then fight off the zombies.">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" as="image" href="img/hero.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <img class="scene" src="img/hero.webp" alt="Two players slow dancing on a snowy rooftop with the city lit up behind them" width="1920" height="1080">
+  <div class="hang">
+    <div class="sign">
+      <h1><svg viewBox="0 0 8 7" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ef5d78" d="M1 0h2v1h2V0h2v1h1v3H7v1H6v1H5v1H3V6H2V5H1V4H0V1h1z"/><path fill="#ffd0da" d="M1 2h1v1H1z"/></svg>Becho</h1>
+      <p class="line">A cozy house for two.<br>And zombies.</p>
+      <a class="btn big" data-download href="https://github.com/Baz001/play-becho/releases/latest/download/Becho-Setup.exe">Download for Windows</a>
+      <p class="small">Free, 122 MB, version 0.7.1. You have to be 18 or older to have an account.</p>
+      <p class="phone">Becho runs on a Windows PC, so open this page there to install it.</p>
+      <a class="more" href="#trailer">Watch the trailer</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="trailer" id="trailer">
+  <h2>See it in a minute</h2>
+  <video controls playsinline preload="none" poster="img/living.webp" width="1280" height="720" src="trailer.mp4" aria-label="Becho trailer, 56 seconds"></video>
+</section>
+
+<section class="cozy">
+  <div class="row">
+    <img src="img/make.webp" alt="The character maker, with hair colors and hair styles to pick from" width="784" height="756" loading="lazy">
+    <div><h2>Make yourself</h2><p>Pick a face, hair, clothes and hats until it looks like you. There's makeup and beards, and yes, you can be green.</p></div>
+  </div>
+  <div class="row flip">
+    <img src="img/deco.webp" alt="A purple bedroom being decorated, with a row of chairs to choose from along the bottom" width="1200" height="834" loading="lazy">
+    <div><h2>Decorate it your way</h2><p>Drag furniture anywhere, swap the wallpaper, and hang up your own photos. You earn coins by doing things together. You can't buy them with real money.</p></div>
+  </div>
+  <div class="row">
+    <img src="img/draw.webp" alt="Two players drawing one heart on the same page, each doing half" width="860" height="542" loading="lazy">
+    <div><h2>Do stuff together</h2><p>Draw on the same page at the same time. Cook, fish, play board games and arcade games, leave each other notes, or just sit on the couch with the lights low.</p></div>
+  </div>
+</section>
+
+<section class="rooms">
+  <h2>15 rooms to open</h2>
+  <div class="view"><img id="room" src="img/living.webp" alt="Living room" width="1280" height="720"></div>
+  <div class="doors" role="group" aria-label="Pick a room">
+    <button aria-pressed="true" data-r="living">Living room</button><button data-r="beach">Beach</button><button data-r="greenhouse">Greenhouse</button><button data-r="cinema">Movie basement</button><button data-r="treehouse">Treehouse</button><button data-r="library">Library</button><button data-r="cabin">Snowy cabin</button><button data-r="rooftop">Rooftop</button>
+  </div>
+</section>
+
+<section class="zombies">
+  <div class="in">
+    <h2>Then it gets <b>dark</b></h2>
+    <p class="lead">Zombie Survival is a whole second game inside the house. Play it alone or with your person.</p>
+    <p class="count"><b>9</b> maps, <b>38</b> weapons, <b>8</b> bosses</p>
+    <div class="shots">
+      <figure class="wide"><img src="img/boss.webp" alt="A giant zombie DJ boss lighting up a dance floor at the carnival" width="1200" height="674" loading="lazy"><figcaption>That's the DJ. Stay off the dance floor.</figcaption></figure>
+      <figure><img src="img/loot.webp" alt="Searching the fridge in an empty house" width="1200" height="674" loading="lazy"><figcaption>Walk into houses and search everything.</figcaption></figure>
+      <figure><img src="img/help.webp" alt="One player helping the other back up while a zombie walks closer" width="1200" height="675" loading="lazy"><figcaption>Pick each other back up.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="get" id="get">
+  <div class="paper">
+    <h2>Get Becho</h2>
+    <a class="btn big" data-download href="https://github.com/Baz001/play-becho/releases/latest/download/Becho-Setup.exe">Download for Windows</a>
+    <p>Your browser or Windows might stop you, because the game is new and the installer isn't signed yet. Here's how to get through.</p>
+    <ol>
+      <li><b>If your browser blocks the download,</b> open the downloads list, click the three dots next to the file and pick <b>Keep</b>. In Edge you may have to click <b>Show more</b> and <b>Keep anyway</b> too.</li>
+      <li><b>Open the file.</b> If you see a blue box that says Windows protected your PC, click <b>More info</b>, then <b>Run anyway</b>.</li>
+      <li><b>Sign up and make your character.</b></li>
+      <li><b>Get your person in.</b> One of you makes the house and shares the code. The other types it in and knocks.</li>
+    </ol>
+    <p class="small">Only get Becho from this page. If somebody sends you the file another way, don't run it.</p>
+    <details><summary>Check that your file is the real one</summary><p>In PowerShell, run <code>Get-FileHash Becho-Setup.exe</code> in your Downloads folder. For version 0.7.1 it should say:</p><code class="hash">B29C12E3AC66114BAD06565001C59BA64AEA951BA25A8472B2560CD4FCFF7E12</code></details>
+  </div>
+</section>
+</main>
+<footer>Made by Baz, for Echo.</footer>
+<script>
+const img = document.querySelector('#room'), doors = document.querySelectorAll('.doors button');
+doors.forEach(b => b.addEventListener('click', () => { doors.forEach(d => d.setAttribute('aria-pressed', d === b)); img.src = `img/${b.dataset.r}.webp`; img.alt = b.textContent; }));
+</script>
+</body>
+</html>
