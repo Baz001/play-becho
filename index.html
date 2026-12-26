@@ -16,7 +16,7 @@
     <h1>Becho</h1>
     <p class="line">One door.<br>Lots of worlds.</p>
     <a class="btn big" data-download href="https://github.com/Baz001/play-becho/releases/latest/download/Becho-Setup.exe">Download for Windows</a>
-    <p class="small">Free, <span id="size">122 MB</span>, version <span class="ver">0.9.2</span>. You have to be 18 or older to have an account.</p>
+    <p class="small">Free, <span id="size">129 MB</span>, version <span class="ver">0.10.0</span>. You have to be 18 or older to have an account.</p>
     <p class="phone">Becho runs on a Windows PC, so open this page there to install it.</p>
   </div>
   <div class="porch">
@@ -25,7 +25,7 @@
       <img class="leaf" src="img/door-leaf.png" alt="" width="144" height="200">
       <img class="frame" src="img/door-frame.png" alt="" width="144" height="200">
     </div>
-    <div class="where" role="group" aria-label="Pick a world to look into"><button aria-pressed="true" data-w="home" data-t="Your own house. Decorate it, cook, dance and keep a cat." data-a="Two players slow dancing in the living room">Home</button><button aria-pressed="false" data-w="outside" data-t="One big zombie world with everybody in it." data-a="A crowd of zombies on a street at night">The Outside</button><button aria-pressed="false" data-w="zombies" data-t="Waves of zombies, silly weapons and big bosses." data-a="Two players fighting zombies in the yard">Zombie Survival</button><button aria-pressed="false" data-w="eldermere" data-t="A medieval world with a castle town and dragons." data-a="A knight running from a frost dragon">Eldermere<small>Coming soon</small></button></div>
+    <div class="where" role="group" aria-label="Pick a world to look into"><button aria-pressed="true" data-w="home" data-t="Your own house. Decorate it, cook, dance and keep a cat." data-a="Two players slow dancing in the living room">Home</button><button aria-pressed="false" data-w="outside" data-t="One big zombie world with everybody in it." data-a="A crowd of zombies on a street at night">The Outside</button><button aria-pressed="false" data-w="eldermere" data-t="A medieval world with a castle town and dragons." data-a="A knight running from a frost dragon">Eldermere<small>Coming soon</small></button></div>
     <p class="tell" id="tell" aria-live="polite">Your own house. Decorate it, cook, dance and keep a cat.</p>
   </div>
 </header>
@@ -59,7 +59,7 @@
 </section>
 
 <section class="cozy" id="home">
-  <div class="intro"><h2>And then you go home</h2><p>Your house is where you live. Do it up on your own, or share it with your person.</p></div>
+  <div class="intro"><h2>And then you go home</h2><p>Your house is where you live. Pick a solo house and do it up on your own, or a partnered one and share it with your person. If you start solo, somebody can still move in later.</p></div>
   <div class="row">
     <img src="img/make.webp" alt="The character maker, with hair colors and hair styles to pick from" width="784" height="756" loading="lazy">
     <div><h2>Make yourself</h2><p>Pick a face, hair, clothes and hats until it looks like you. There's makeup and beards, and yes, you can be green.</p></div>
@@ -82,22 +82,9 @@
   </div>
 </section>
 
-<section class="zombies" id="zombies">
-  <div class="in">
-    <h2>Zombie <b>Survival</b></h2>
-    <p class="lead">Got half an hour? Hold out against waves of zombies, on your own or as a team.</p>
-    <p class="count"><b>9</b> maps, <b>38</b> weapons, <b>8</b> bosses</p>
-    <div class="shots">
-      <figure class="wide"><img src="img/boss.webp" alt="A giant zombie DJ boss lighting up a dance floor at the carnival" width="1200" height="674" loading="lazy"><figcaption>That's the DJ. Stay off the dance floor.</figcaption></figure>
-      <figure><img src="img/loot.webp" alt="Searching the fridge in an empty house" width="1200" height="674" loading="lazy"><figcaption>Walk into houses and search everything.</figcaption></figure>
-      <figure><img src="img/help.webp" alt="One player helping the other back up while a zombie walks closer" width="1200" height="675" loading="lazy"><figcaption>Pick each other back up.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
 <section class="trailer" id="trailer">
-  <h2>See the house in a minute</h2>
-  <video controls playsinline preload="none" poster="img/living.webp" width="1280" height="720" src="trailer.mp4" aria-label="Becho trailer, 56 seconds"></video>
+  <h2>See the house in half a minute</h2>
+  <video controls playsinline preload="none" poster="img/living.webp" width="1280" height="720" src="trailer.mp4" aria-label="A look around the house, 28 seconds"></video>
 </section>
 
 <section class="get" id="get">
@@ -113,7 +100,7 @@
       <li><b>That's it.</b> From here on Becho updates itself. Restart when it asks, so you and your friends stay on the same version.</li>
     </ol>
     <p class="small">Only get Becho from this page. If somebody sends you the file another way, don't run it.</p>
-    <details><summary>Check that your file is the real one</summary><p>In PowerShell, run <code>Get-FileHash Becho-Setup.exe</code> in your Downloads folder. For version <span class="ver">0.9.2</span> it should say:</p><code class="hash">22485556C08F895FE55F8F8634806A5EC46943177E3D7D0ABC3C180C1F9F6ACA</code></details>
+    <details><summary>Check that your file is the real one</summary><p>In PowerShell, run <code>Get-FileHash Becho-Setup.exe</code> in your Downloads folder. For version <span class="ver">0.10.0</span> it should say:</p><code class="hash">F52A3CBEBB50696C00CCBF0D94835B850A03EFC45793B5368F3D54C161F3CBF1</code></details>
   </div>
 </section>
 </main>
