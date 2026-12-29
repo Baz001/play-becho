@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://tdgoaikzjnvkjxkpqlpw.supabase.co; form-action 'none'; base-uri 'none'">
+<title>Becho, pick a new password</title>
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reset.css">
+</head>
+<body class="reset">
+<main>
+  <h1><a href="./">Becho</a></h1>
+  <section class="card" id="pick" hidden>
+    <h2>Pick a new password</h2>
+    <form id="form">
+      <label for="a">New password</label>
+      <input id="a" type="password" autocomplete="new-password" minlength="8" required aria-describedby="hint">
+      <p class="small" id="hint">At least 8 characters.</p>
+      <label for="b">Type it again</label>
+      <input id="b" type="password" autocomplete="new-password" required>
+      <label class="show"><input id="see" type="checkbox"> Show what I type</label>
+      <button class="btn" id="save">Save it</button>
+      <p class="note" id="note" role="alert"></p>
+    </form>
+  </section>
+  <section class="card" id="done" hidden>
+    <h2 tabindex="-1">All set!</h2>
+    <p>Your new password works now. Open Becho on your PC, press <b>Log in</b> and use it there with your email.</p>
+    <p class="small">You got logged out everywhere, so nobody else stays in your account.</p>
+  </section>
+  <section class="card" id="old" hidden>
+    <h2 tabindex="-1">This link doesn't work anymore</h2>
+    <p>Every link works only once and only for a short time. Here is how to get a new one:</p>
+    <ol><li>Open Becho on your PC and press <b>Log in</b>.</li><li>Press <b>Forgot your password?</b> and type in your email.</li><li>Open the newest email and tap the link in it. You don't need a code.</li></ol>
+  </section>
+  <noscript><section class="card"><h2>Please turn on JavaScript</h2><p>This page needs it to save your new password.</p></section></noscript>
+</main>
+<script src="reset.js"></script>
+</body>
+</html>
